@@ -70,15 +70,6 @@ hardware ones. Without libjack or `jackd` they're skipped.
 
 ## Changes in this fork
 
-**Before 1.0** (h3ll5ur7er, then this fork):
-
-- Moved to .NET 8, and added the AudioTranscription sample.
-- Finds the native library with `NativeLibrary` at run time, rather than by how it was built; resolution moved to the
-  base client, so a `Controller` created first no longer crashes.
-- Fixed reading MIDI input.
-- `Controller.Connect` by port name, and a port type `Unknown` for types other than audio and MIDI.
-- Published as the JackSharpCore NuGet package.
-
 **1.1.1:**
 
 - **A port without a buffer no longer crashes the process.** PipeWire's JACK can answer `jack_port_get_buffer` with
@@ -109,6 +100,15 @@ hardware ones. Without libjack or `jackd` they're skipped.
   AOT.
 - Removed the CSCore binding, whose library is no longer maintained, and the unused transport wrappers.
 - Tests rewritten for the new API, starting a dummy JACK server when none is running.
+
+**Before 1.0** (h3ll5ur7er, then this fork):
+
+- Moved to .NET 8, and added the AudioTranscription sample.
+- Finds the native library with `NativeLibrary` at run time, rather than by how it was built; resolution moved to the
+  base client, so a `Controller` created first no longer crashes.
+- Fixed reading MIDI input.
+- `Controller.Connect` by port name, and a port type `Unknown` for types other than audio and MIDI.
+- Published as the JackSharpCore NuGet package.
 
 ## License
 
