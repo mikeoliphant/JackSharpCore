@@ -70,6 +70,11 @@ hardware ones. Without libjack or `jackd` they're skipped.
 
 ## Changes in this fork
 
+**1.1.2:**
+
+- **The license travels with the package:** `LICENSE` is in the package, and is copied to `licenses/JackSharpCore/` in
+  the build output of projects that reference it, so apps can ship it with their binaries.
+
 **1.1.1:**
 
 - **A port without a buffer no longer crashes the process.** PipeWire's JACK can answer `jack_port_get_buffer` with

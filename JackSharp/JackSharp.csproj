@@ -1,7 +1,7 @@
 <Project Sdk="Microsoft.NET.Sdk">
 	<PropertyGroup>
 		<PackageId>JackSharpCore</PackageId>
-		<Version>1.1.1</Version>
+		<Version>1.1.2</Version>
 		<TargetFramework>net8.0</TargetFramework>
 		<RootNamespace>JackSharp</RootNamespace>
 		<AssemblyName>JackSharp</AssemblyName>
@@ -21,5 +21,14 @@
 	</PropertyGroup>
 	<ItemGroup>
 		<None Include="..\README.md" Pack="true" PackagePath="\" />
+	</ItemGroup>
+	<!--
+		The license (both copyright lines), in licenses/JackSharpCore/ in the build output of every project that references
+		JackSharpCore (as a content file from the package, or through a project reference), so apps ship it. Also in the
+		package's root.
+	-->
+	<ItemGroup>
+		<None Include="..\LICENSE" Link="licenses\JackSharpCore\LICENSE" CopyToOutputDirectory="PreserveNewest" Visible="false"
+			Pack="true" PackagePath="\;contentFiles\any\any\licenses\JackSharpCore\" BuildAction="None" PackageCopyToOutput="true" />
 	</ItemGroup>
 </Project>
